@@ -41,3 +41,7 @@ The repository contains the loader and hot-reload add-on. Use your existing game
 
 - BepInEx upstream build: https://builds.bepinex.dev/projects/bepinex_be/793/BepInEx-Unity.IL2CPP-win-x64-6.0.0-be.793%2Bdbc82f0.zip
 - ScriptEngine upstream source: https://github.com/ChenRuoT/ScriptEngine.IL2CPP/tree/v0.2.0
+
+## ScriptEngine reload settings
+
+The included ScriptEngine config sets `DiagnosePinned = false` to skip the scan that can stall the game after a mod reload. Hot reload and cleanup still run. For an existing install, close the game and change this setting under `[Advanced]` in `BepInEx/config/com.shiunaya.bepinex.scriptengine.il2cpp.cfg` to preserve your other settings.
