@@ -1,0 +1,9 @@
+# Existing Users
+
+This add-on requires a working BepInEx 6 IL2CPP install for Flipping is Hard.
+
+1. Close the game. If your ScriptEngine config is customized, back it up first.
+2. Extract the [existing-install add-on ZIP](FIH-Mods-Menu-Existing-BepInEx-Addon.zip) into the folder containing `Flipping is Hard.exe`, merging its `BepInEx` folder with yours.
+3. Launch the game and open **Mods** from the main menu.
+
+The add-on includes ScriptEngine, the Mods Menu, the startup patcher, and the working ScriptEngine config. It also includes the Hello Flipping jump-height example, its C# source, and build-and-reload scripts. ScriptEngine loads the example on startup. Use **Mods → Installed** to disable it if you want the default jump height. A local .NET SDK is needed only if you want to rebuild it.
