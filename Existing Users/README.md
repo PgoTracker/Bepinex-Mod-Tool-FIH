@@ -10,3 +10,5 @@ This add-on requires a working BepInEx 6 IL2CPP install for Flipping is Hard.
 The add-on includes ScriptEngine, the Mods Menu, the startup patcher, and the working ScriptEngine config. It also includes the Hello Flipping jump-height example, its C# source, and build-and-reload scripts. ScriptEngine loads the example on startup. Use **Mods → Installed** to disable it if you want the default jump height. A local .NET SDK is needed only if you want to rebuild it.
 
 The add-on also includes **Reloadable UI Example**, a blue panel that demonstrates clean UI removal on unload. You can disable either example under **Mods → Installed**.
+
+ScriptEngine 0.2.1 for Flipping is Hard prepares scripts in the background and reloads only changed groups. Mods in the same package or linked by declared dependencies reload together. Plugin callbacks still run on the game thread and can briefly pause play. Press F6 with the default settings to force a full reload.

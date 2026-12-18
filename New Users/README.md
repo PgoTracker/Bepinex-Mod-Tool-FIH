@@ -7,3 +7,5 @@ Use this setup if you do not have BepInEx in Flipping is Hard.
 3. Launch the game and open **Mods** from the main menu. Allow extra time on the first launch while BepInEx generates the game references.
 
 The included .NET SDK is used to build mods from source. If you already have a working BepInEx install, use the [Existing Users add-on](../Existing%20Users/) instead.
+
+ScriptEngine 0.2.1 for Flipping is Hard prepares scripts in the background and reloads only changed groups. Mods in the same package or linked by declared dependencies reload together. Plugin callbacks still run on the game thread and can briefly pause play. Press F6 with the default settings to force a full reload.
