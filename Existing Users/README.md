@@ -11,8 +11,8 @@ The add-on includes ScriptEngine, the Mods Menu, the startup patcher, and the wo
 
 The add-on also includes **Reloadable UI Example**, a blue panel that demonstrates clean UI removal on unload. You can disable either example under **Mods → Installed**.
 
-ScriptEngine 0.2.1 for Flipping is Hard prepares scripts in the background and reloads only changed groups. Mods in the same package or linked by declared dependencies reload together. Plugin callbacks still run on the game thread and can briefly pause play. Press F6 with the default settings to force a full reload.
+ScriptEngine 0.2.2 for Flipping is Hard prepares scripts in the background and reloads only changed groups. Mods in the same package or linked by declared dependencies reload together. Plugin callbacks still run on the game thread and can briefly pause play. Full reload has no default shortcut. ScriptEngine ignores F6 even in older configs. You can assign another key using ReloadKey. Menu actions and automatic file reloads still work.
 
 ## Loader updates
 
-This package includes FIH Mod Loader 0.5.3 and startup patcher 0.5.0. Install both together with the game closed. For future updates, open **Mods > Updates**, click **Check updates**, select **Update loader** on the teal row, then restart the game. You can cancel before restarting. The updater verifies signed menu and ScriptEngine packages. Changes to the startup patcher still require manual installation.
+This package includes FIH Mod Loader 0.5.4 and startup patcher 0.5.0. Install both together with the game closed. For future updates, open **Mods > Updates**, click **Check updates**, select **Update loader** on the teal row, then restart the game. You can cancel before restarting. The updater verifies signed menu and ScriptEngine packages. Changes to the startup patcher still require manual installation.
