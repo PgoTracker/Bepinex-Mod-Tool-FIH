@@ -18,7 +18,7 @@ namespace HelloFlipping
     // Loader reads the mod ID, display name, and version from left to right.
     // The commas separate those values. Quotation marks surround text.
 
-    [BepInPlugin(ModId, "Hello Flipping", "1.1.0")]
+    [BepInPlugin(ModId, "Hello Flipping", "1.2.1")]
 
     // A class groups values and instructions that belong together. The colon
     // means our class starts with the tools in BasePlugin. public lets the Mod Loader see this
@@ -27,13 +27,13 @@ namespace HelloFlipping
 
     public sealed class HelloPlugin : BasePlugin
     {
-        // Start here. Try changing 1.25f to 1.10f and rebuilding.
+        // Start here. Try changing 2.50f to 1.10f and rebuilding.
         // float is a type of number that can have a decimal part. The f at the
         // end tells C# this number is a float. const means the value is fixed
-        // in this build. 1.25 means 25% more upward force. 1.0 uses the game's
+        // in this build. 2.50 means 150% more upward force. 1.0 uses the game's
         // original force. The game's physics still decides how high you go.
 
-        private const float JumpForceMultiplier = 1.25f;
+        private const float JumpForceMultiplier = 2.50f;
 
         // string means text. Keep the ID the same across builds so the loader
         // still recognizes this as the same mod.
@@ -46,6 +46,7 @@ namespace HelloFlipping
         // meaning to C# here. We keep Harmony so Unload can undo its changes.
 
         private Harmony _harmony;
+        private ActiveLabel _activeLabel;
 
         // A method is a named set of instructions. ScriptEngine calls Load
         // when the mod starts. override lets us write what Load does for this mod.
@@ -65,8 +66,11 @@ namespace HelloFlipping
 
             _harmony.CreateClassProcessor(typeof(JumpPatch)).Patch();
 
+            _activeLabel = new ActiveLabel();
+            _activeLabel.Show($"Hello Flipping active ({JumpForceMultiplier:0.00}× jump force)");
+
             // The $ lets us put a value inside a string with { }. The :0.00
-            // displays the number with two decimal places, such as 1.25.
+            // displays the number with two decimal places, such as 2.50.
 
             Log.LogMessage($"Hello Flipping loaded at {JumpForceMultiplier:0.00}x upward force.");
         }
@@ -79,6 +83,8 @@ namespace HelloFlipping
             // ?. only calls UnpatchSelf when _harmony exists. null means this
             // field no longer points at an object.
 
+            _activeLabel?.Hide();
+            _activeLabel = null;
             _harmony?.UnpatchSelf();
             _harmony = null;
             return true;
