@@ -6,4 +6,4 @@ ScriptEngine 0.2.2 for Flipping is Hard prepares scripts in the background and r
 
 ## Loader updates
 
-This package includes FIH Mod Loader 0.5.7 and startup patcher 0.5.0. For future updates, open **Mods > Updates**, click **Check updates**, select **Update loader** on the teal row, then restart the game. You can cancel before restarting. The updater verifies signed menu and ScriptEngine packages. Changes to the startup patcher still require manual installation.
+This package includes FIH Mod Loader 0.5.8 and startup patcher 0.5.0. For future updates, open **Mods > Updates**, click **Check updates**, select **Update loader** on the teal row, then restart the game. You can cancel before restarting. The updater verifies signed menu and ScriptEngine packages. Changes to the startup patcher still require manual installation.
